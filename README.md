@@ -10,13 +10,10 @@ Institut Bisnis dan Teknologi Indonesia (INSTIKI) · Bali, Indonesia
 
 **Intelligent Knowledge Assistant for Real-time Interaction.** A mobile web app that places a 3D guide at real locations in Bali and answers visitors' spoken questions about the place, in Indonesian or English.
 
-```mermaid
-flowchart LR
-    A[Voice question<br/>and location] --> B[Location check]
-    B --> C[Speech to text]
-    C --> D[LLM with<br/>site knowledge]
-    D --> E[Answer in<br/>ID or EN]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sudanawijaya/sudanawijaya/main/assets/flow-dark.svg">
+  <img src="https://raw.githubusercontent.com/Sudanawijaya/sudanawijaya/main/assets/flow-light.svg" alt="Flow: voice question and location, location check, speech to text, LLM with site knowledge, answer in Indonesian or English" width="100%">
+</picture>
 
 * **15 AR points** across Penglipuran Village, the INSTIKI campus, and Bajra Sandhi Renon
 * **Rendered on demand:** the 3D character loads only within 50 meters of a point, which reduces GPU work
