@@ -62,6 +62,14 @@ How would you classify this message? Choose an answer to start. The quiz keeps s
   <img src="./assets/card-rentcar.svg" width="270" alt="RentCar: Laravel car rental app, priced by day, with a receipt" />
 </p>
 
+## Milestones
+
+<p align="center">
+  <a href="https://github.com/Sudanawijaya/Project-Magang-Timedoor-Landing-Page-"><img src="./assets/medal-timedoor.svg" width="270" alt="2025: Timedoor internship, built the landing page for the coding school" /></a>
+  <a href="https://github.com/Sudanawijaya/Final-Exam-Laravel-Timedoor"><img src="./assets/medal-ratings.svg" width="270" alt="500K ratings ranked with a Bayesian average over a seeded test dataset" /></a>
+  <img src="./assets/medal-villora.svg" width="270" alt="50+ automated tests on Villora, passing in GitHub Actions" />
+</p>
+
 ## Stack
 
 <p align="center">

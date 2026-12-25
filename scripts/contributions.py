@@ -94,13 +94,12 @@ def draw(weeks, langs, note=""):
         A, B, c, t = a * .9, b * .9, RAMP[lvl], y - h
         grow = ""
         if count:
-            grow = (f'<animateTransform attributeName="transform" type="translate" values="0 {h * .22:.1f};0 0;0 {h * .22:.1f}" '
-                    f'dur="7s" begin="-{(w * .13 + d * .2) % 7:.1f}s" calcMode="spline" keyTimes="0;.5;1" '
-                    f'keySplines=".4 0 .6 1;.4 0 .6 1" repeatCount="indefinite"/>')
+            grow = (f'<animate attributeName="fill-opacity" values="1;.55;1" dur="5s" '
+                    f'begin="-{(w * .13 + d * .2) % 5:.1f}s" repeatCount="indefinite"/>')
         out.append(
             f'<g><path fill="{shade(c, .5)}" d="M{x - A:.1f} {t:.1f}L{x:.1f} {t + B:.1f}V{y + B:.1f}L{x - A:.1f} {y:.1f}Z"/>'
             f'<path fill="{shade(c, .7)}" d="M{x + A:.1f} {t:.1f}L{x:.1f} {t + B:.1f}V{y + B:.1f}L{x + A:.1f} {y:.1f}Z"/>'
-            f'<path fill="{c}" d="M{x:.1f} {t - B:.1f}L{x + A:.1f} {t:.1f}L{x:.1f} {t + B:.1f}L{x - A:.1f} {t:.1f}Z"/>{grow}</g>')
+            f'<path fill="{c}" d="M{x:.1f} {t - B:.1f}L{x + A:.1f} {t:.1f}L{x:.1f} {t + B:.1f}L{x - A:.1f} {t:.1f}Z">{grow}</path></g>')
 
     if note:
         text(1156, 62, note, 21, "#93A1B1", anchor="end")
