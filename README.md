@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Komang Gede Sudana Wijaya" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sudanawijaya/sudanawijaya/main/assets/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/Sudanawijaya/sudanawijaya/main/assets/banner-light.svg" alt="Komang Gede Sudana Wijaya" width="100%">
 </picture>
 
 **Informatics student building AI applications people can use, from location based AR to Indonesian legal NLP.**
