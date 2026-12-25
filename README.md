@@ -1,44 +1,26 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sudanawijaya/sudanawijaya/main/assets/banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/Sudanawijaya/sudanawijaya/main/assets/banner-light.svg" alt="Komang Gede Sudana Wijaya" width="100%">
-</picture>
+<img src="https://raw.githubusercontent.com/Sudanawijaya/sudanawijaya/main/assets/hero.svg" width="100%" alt="Komang Sudana Wijaya teaches machines to read Indonesian law from Bali">
 
-**Informatics student building AI applications people can use, from location based AR to Indonesian legal NLP.**
-Institut Bisnis dan Teknologi Indonesia (INSTIKI) · Bali, Indonesia
+I study informatics at INSTIKI in Denpasar. My thesis is a chatbot that reads a message and works out which part of Indonesia's cyber law (UU ITE) it might break. It pairs IndoBERT with document retrieval and an LLM.
 
-## Featured project: IKARI
+It is harder than it sounds. Try it yourself.
 
-**Intelligent Knowledge Assistant for Real-time Interaction.** A mobile web app that places a 3D guide at real locations in Bali and answers visitors' spoken questions about the place, in Indonesian or English.
+## Can you label it?
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sudanawijaya/sudanawijaya/main/assets/flow-dark.svg">
-  <img src="https://raw.githubusercontent.com/Sudanawijaya/sudanawijaya/main/assets/flow-light.svg" alt="Flow: voice question and location, location check, speech to text, LLM with site knowledge, answer in Indonesian or English" width="100%">
-</picture>
+Someone sent this message. Pick the label that fits. Three rounds, and it keeps score.
 
-* **15 AR points** across Penglipuran Village, the INSTIKI campus, and Bajra Sandhi Renon
-* **Rendered on demand:** the 3D character loads only within 50 meters of a point, which reduces GPU work
-* **Scoped answers:** the assistant is instructed to stay on each site's topic and decline unrelated questions
+<img src="https://raw.githubusercontent.com/Sudanawijaya/sudanawijaya/main/assets/case-1.svg" width="100%" alt="Case 1 of 3. Message: Send Rp5,000,000 by tonight, or your private photos go to everyone in your contacts.">
 
-Built with TypeScript, Three.js, LocAR.js, PHP, and the OpenAI API.
+<a href="https://github.com/Sudanawijaya/sudanawijaya/blob/main/play/1-wrong-0.md"><img src="https://raw.githubusercontent.com/Sudanawijaya/sudanawijaya/main/assets/label-defamation.svg" width="400" alt="Defamation, Article 27A"></a>
+<a href="https://github.com/Sudanawijaya/sudanawijaya/blob/main/play/1-right-1.md"><img src="https://raw.githubusercontent.com/Sudanawijaya/sudanawijaya/main/assets/label-extortion.svg" width="400" alt="Extortion or threat, Article 27B"></a>
+<a href="https://github.com/Sudanawijaya/sudanawijaya/blob/main/play/1-wrong-0.md"><img src="https://raw.githubusercontent.com/Sudanawijaya/sudanawijaya/main/assets/label-consumer.svg" width="400" alt="Misleading consumers, Article 28(1)"></a>
+<a href="https://github.com/Sudanawijaya/sudanawijaya/blob/main/play/1-wrong-0.md"><img src="https://raw.githubusercontent.com/Sudanawijaya/sudanawijaya/main/assets/label-none.svg" width="400" alt="No clear violation, None of these"></a>
 
-[Live app](https://hikari.my.id/ikari/) · [Source code](https://github.com/Sudanawijaya/IKARI)
+<sub>Invented messages, simplified for a game. Not legal advice.</sub>
 
-## Current research
+## Things I've built
 
-**UU ITE violation analysis chatbot (undergraduate thesis).** A hybrid system combining IndoBERT, retrieval augmented generation, and an LLM to analyze potential violations of Indonesia's Electronic Information and Transactions Law. Code is not public yet.
+**[A book rating app](https://github.com/Sudanawijaya/Final-Exam-Laravel-Timedoor)** in Laravel. A book with three perfect votes should not beat one with three hundred good ones, so rankings use a weighted score.
 
-## Other work
+**[A landing page for a kids' coding school](https://github.com/Sudanawijaya/Project-Magang-Timedoor-Landing-Page-)** in Laravel and Tailwind, from my internship at Timedoor.
 
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| [Book Rating App](https://github.com/Sudanawijaya/Final-Exam-Laravel-Timedoor) | Ranks books with a weighted score, tracks author trends, and limits repeat ratings to one per 24 hours | Laravel, PHP |
-| [Coding Academy Landing Page](https://github.com/Sudanawijaya/Project-Magang-Timedoor-Landing-Page-) | Landing page for a children's coding school, built during my internship at Timedoor | Laravel Blade, Tailwind CSS |
-
-## Tools
-
-![TypeScript](https://img.shields.io/badge/TypeScript-1F2937?style=flat-square&logo=typescript&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-1F2937?style=flat-square&logo=threedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-1F2937?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-1F2937?style=flat-square&logo=laravel&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1F2937?style=flat-square&logo=tailwindcss&logoColor=white)
+The thesis code is not public yet.
