@@ -41,18 +41,6 @@ IndoBERT classifies the question, a retriever finds the relevant passages, and a
   <img src="./assets/pipeline.svg" width="100%" alt="Question, IndoBERT classifier, retriever over UU ITE passages, LLM, answer with its source" />
 </p>
 
-## Try the UU ITE quiz
-
-How would you classify this message? Choose an answer to start. The quiz keeps score across three rounds.
-
-> Send Rp5,000,000 by tonight, or your private photos go to everyone in your contacts.
-
-<a href="./play/1-wrong-0.md"><img src="./assets/label-defamation.svg" width="48%" alt="Defamation, Article 27A"></a>
-<a href="./play/1-right-1.md"><img src="./assets/label-extortion.svg" width="48%" alt="Extortion or threat, Article 27B"></a>
-<a href="./play/1-wrong-0.md"><img src="./assets/label-consumer.svg" width="48%" alt="Misleading consumers, Article 28(1)"></a>
-<a href="./play/1-wrong-0.md"><img src="./assets/label-none.svg" width="48%" alt="No clear violation, None of these"></a>
-
-<sub>Fictional examples for practice only. This quiz does not provide legal advice.</sub>
 
 ## Other projects
 
