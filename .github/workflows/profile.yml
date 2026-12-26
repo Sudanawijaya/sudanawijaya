@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 19 * * *" # 03:17 in Bali
+    - cron: "17 1,7,13,19 * * *" # every 6 hours: 03:17, 09:17, 15:17, 21:17 in Bali
   workflow_dispatch:
 
 permissions:
