@@ -47,7 +47,7 @@ IndoBERT classifies the question, a retriever finds the relevant passages, and a
 <p align="center">
   <img src="./assets/card-villora.svg" width="270" alt="Villora: villa bookings and daily operations, with an AI concierge. Laravel, React, PostgreSQL and FastAPI." />
   <a href="https://github.com/Sudanawijaya/Project-Magang-Timedoor-Landing-Page-"><img src="./assets/card-timedoor.svg" width="270" alt="Timedoor Academy: internship landing page for kids' coding classes. Laravel and Tailwind CSS." /></a>
-  <img src="./assets/card-rentcar.svg" width="270" alt="RentCar: Laravel car rental app, priced by day, with a receipt" />
+  <a href="https://github.com/Sudanawijaya/RentCar"><img src="./assets/card-rentcar.svg" width="270" alt="RentCar: Laravel car rental app, priced by day, with a receipt" /></a>
 </p>
 
 ## Milestones
