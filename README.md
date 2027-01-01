@@ -41,6 +41,11 @@ IndoBERT classifies the question, a retriever finds the relevant passages, and a
   <img src="./assets/pipeline.svg" width="100%" alt="Question, IndoBERT classifier, retriever over UU ITE passages, LLM, answer with its source" />
 </p>
 
+## [Chatbot Hari Baik Bali](https://github.com/Sudanawijaya/chatbot-hari-baik-bali)
+
+Ask “Kapan Nyepi 2027?” in Indonesian. A calendar engine computes the date, Gemini explains the result, and a separate check flags dates that the tools didn’t return.
+
+[See example results](https://github.com/Sudanawijaya/chatbot-hari-baik-bali#contoh-hasil-mesin) · [Try the notebook](https://github.com/Sudanawijaya/chatbot-hari-baik-bali#menjalankan)
 
 ## Other projects
 
